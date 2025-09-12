@@ -1,7 +1,5 @@
 function App() {
-  return (
-    <div>Express-Clean</div>
-  )
+  return <div>Express-Clean</div>;
 }
 
-export default App
+export default App;
