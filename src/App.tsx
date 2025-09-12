@@ -1,5 +1,7 @@
+import Homepage from "./components/mainPage/Homepage";
+
 function App() {
-  return <div>Express-Clean</div>;
+  return <Homepage />;
 }
 
 export default App;
